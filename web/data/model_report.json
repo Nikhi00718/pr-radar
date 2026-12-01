@@ -1,11 +1,11 @@
 {
-  "trained_at": "2026-10-19T07:46:04+00:00",
+  "trained_at": "2026-12-01T20:09:02+00:00",
   "rows": 373227,
   "test_rows": 106969,
   "repos": 181,
   "base_rate": 0.6093,
-  "auc_model": 0.66,
-  "auc_full": 0.7065,
+  "auc_model": 0.6597,
+  "auc_full": 0.7087,
   "auc_v1": 0.6474,
   "decision": "keep-v1",
   "label": "merged within 30 days",
@@ -13,43 +13,43 @@
   "top_features": [
     {
       "name": "author_prev_merged",
-      "gain": 293638.9
+      "gain": 290674.5
     },
     {
       "name": "merge_rate_shrunk",
-      "gain": 200305.0
+      "gain": 196719.5
     },
     {
       "name": "open_pr_backlog",
-      "gain": 43172.8
+      "gain": 38425.0
     },
     {
       "name": "author_prev_prs",
-      "gain": 39355.0
+      "gain": 36392.4
     },
     {
       "name": "additions",
-      "gain": 38681.1
+      "gain": 35540.0
     },
     {
       "name": "median_first_response_h",
-      "gain": 30522.3
+      "gain": 26580.4
     },
     {
       "name": "outside_merged_90d",
-      "gain": 25251.4
-    },
-    {
-      "name": "body_len",
-      "gain": 23868.7
+      "gain": 22138.4
     },
     {
       "name": "title_len",
-      "gain": 23737.7
+      "gain": 19957.8
+    },
+    {
+      "name": "body_len",
+      "gain": 19289.4
     },
     {
       "name": "merges_30d",
-      "gain": 19987.8
+      "gain": 16742.8
     }
   ],
   "live_features": [
